@@ -1,0 +1,16 @@
+.rojo{
+  background-color:rgb(214, 85, 85) ;
+  border-radius: 5px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+}
+.gris{
+  background-color:rgb(77, 76, 76) ;
+  border-radius: 5px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+}
