@@ -1,14 +1,14 @@
 import React from 'react'
 import './App.css'
 import Header from './Header'
-import Principal from './Principal' 
-import Footer from './Footer'
+import Menu from './Menu.jsx' 
+import {TabBar} from './components/TabBar.jsx'
 const App = () => {
   return (
     <>
     <Header />
-    <Principal contenido="Estoy usando props" />
-    <Footer />
+    <Menu  />
+    <TabBar />
     </>
   )
 }
