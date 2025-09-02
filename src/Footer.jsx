@@ -1,8 +1,8 @@
 import React from 'react'
 import {TabBar} from "./components/TabBar.jsx"
-const Footer = () => {
+const Footer = ({ onTabChange }) => {
   return (
-    <TabBar/>
+    <TabBar onTabChange={onTabChange} />
   )
 }
 

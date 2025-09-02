@@ -1,0 +1,14 @@
+[
+  { "nombre": "Entradas", "description": "fa-utensils", "image": "./milanesa.jpg" },
+  { "nombre": "Platos Principales", "description": "fa-drumstick-bite", "image": "./milanesa.jpg" },
+  { "nombre": "Pastas", "description": "fa-bowl-food", "image": "./milanesa.jpg" },
+  { "nombre": "Pizzas", "description": "fa-pizza-slice", "image": "./milanesa.jpg" },
+  { "nombre": "Hamburguesas", "description": "fa-hamburger", "image": "./milanesa.jpg" },
+  { "nombre": "Ensaladas", "description": "fa-leaf", "image": "./milanesa.jpg" },
+  { "nombre": "Postres", "description": "fa-ice-cream", "image": "./milanesa.jpg" },
+  { "nombre": "Bebidas", "description": "fa-glass-martini-alt", "image": "./milanesa.jpg" },
+  { "nombre": "Vinos", "description": "fa-wine-bottle", "image": "./milanesa.jpg" },
+  { "nombre": "Cervezas", "description": "fa-beer", "image": "./milanesa.jpg" },
+  { "nombre": "Menú Infantil", "description": "fa-child", "image": "./milanesa.jpg" },
+  { "nombre": "Especialidades", "description": "fa-star", "image": "./milanesa.jpg" }
+]

@@ -1,6 +1,6 @@
     
-export const ButtonTab = ({name}) => {
+export const ButtonTab = ({name, onClick}) => {
   return (
-        <button>{name}</button>
+        <button className="button-tab" onClick={onClick}>{name}</button>
     )
 }

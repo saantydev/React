@@ -1,12 +1,10 @@
-import {ButtonTab} from "./ButtonTab.jsx" 
-export function TabBar(){
+import {ButtonTab} from "./ButtonTab.jsx"
+export function TabBar({ onTabChange }){
     return (
         <div className="TabBarContainer">
-            <ButtonTab name = {"DETAILS"}/>
-            <ButtonTab name = {"MENU"}/>
-            <ButtonTab name = {"REVIEWS"}/>
+            <ButtonTab name={"DETAILS"} onClick={() => onTabChange("DETAILS")} />
+            <ButtonTab name={"MENU"} onClick={() => onTabChange("MENU")} />
+            <ButtonTab name={"REVIEWS"} onClick={() => onTabChange("REVIEWS")} />
         </div>
     )
-        
-    
 }
